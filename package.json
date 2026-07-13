@@ -20,10 +20,10 @@
   },
   "devDependencies": {
     "@types/node": "^24.13.1",
-    "@vercel/ncc": "^0.38.4",
-    "eslint": "^10.4.1",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.60.1",
-    "vitest": "^4.1.8"
+    "@vercel/ncc": "^0.44.1",
+    "eslint": "^10.7.0",
+    "typescript": "^7.0.2",
+    "typescript-eslint": "^8.63.0",
+    "vitest": "^4.1.10"
   }
 }
