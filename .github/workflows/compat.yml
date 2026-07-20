@@ -39,8 +39,8 @@ jobs:
     name: Build dist for testing
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with: { node-version: 24, cache: npm }
       - run: npm ci
       - run: npm run build
@@ -61,7 +61,7 @@ jobs:
       run:
         shell: bash
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed pom.xml (hash A)
@@ -132,7 +132,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed bun.lock
@@ -177,7 +177,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed bun.lock
@@ -222,7 +222,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed deps.ts
@@ -270,7 +270,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed deps.ts
@@ -318,7 +318,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed deps.ts
@@ -366,7 +366,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed packages.lock.json (hash A)
@@ -429,7 +429,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed packages.lock.json (hash A)
@@ -503,7 +503,7 @@ jobs:
       NUGET_PACKAGES: ${{ github.workspace }}/.nuget/packages
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed packages.lock.json (hash A)
@@ -566,7 +566,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed project.clj (hash A)
@@ -629,7 +629,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed mix.lock (hash A)
@@ -701,7 +701,7 @@ jobs:
       OTP_VERSION: '27'
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed rebar.lock (hash A)
@@ -771,7 +771,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - id: composer-cache
@@ -837,7 +837,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed build.gradle (hash A)
@@ -908,7 +908,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - id: npm-cache-dir
@@ -975,7 +975,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - id: yarn-cache-dir-path
@@ -1044,7 +1044,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - id: yarn-cache-dir-path
@@ -1113,7 +1113,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed esy.lock/index.json (hash A)
@@ -1179,7 +1179,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed go.sum (hash A)
@@ -1251,7 +1251,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed go.sum (hash A)
@@ -1323,7 +1323,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed go.sum (hash A)
@@ -1395,7 +1395,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed dub.selections.json (hash A)
@@ -1458,7 +1458,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed dub.selections.json (hash A)
@@ -1521,7 +1521,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed lockfiles (A)
@@ -1638,7 +1638,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed lockfiles (A)
@@ -1764,7 +1764,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed bazel lockfiles (A)
@@ -1840,7 +1840,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed bazel lockfiles (A)
@@ -1918,7 +1918,7 @@ jobs:
       GHC_VERSION: '9.6.4'
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed cabal lockfiles (A)
@@ -1998,7 +1998,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed yarn.lock
@@ -2044,11 +2044,11 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - id: setup-python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v7
       - name: Seed Pipfile.lock
         run: echo '{"_meta":{"hash":{"sha256":"A"}}}' > Pipfile.lock
       - name: Seed cache payload
@@ -2088,7 +2088,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed Cargo.lock
@@ -2145,7 +2145,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed build.sbt
@@ -2193,7 +2193,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed requirements.txt
@@ -2256,7 +2256,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed requirements.txt
@@ -2319,7 +2319,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed requirements.txt
@@ -2382,7 +2382,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed requirements.txt
@@ -2474,7 +2474,7 @@ jobs:
             path: ~/.cache/pip
             seedpath: /home/runner/.cache/pip
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed requirements.txt
@@ -2537,7 +2537,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - id: pip-cache
@@ -2603,7 +2603,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - id: pip-cache
@@ -2669,7 +2669,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - id: pip-cache
@@ -2739,7 +2739,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed Cartfile.resolved (hash A)
@@ -2802,7 +2802,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed Podfile.lock (hash A)
@@ -2873,7 +2873,7 @@ jobs:
       KEY_NS: compat-${{ github.run_id }}-${{ github.run_attempt }}-
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed Package.resolved (hash A)
@@ -2938,7 +2938,7 @@ jobs:
       MINT_LINK_PATH: .mint/bin
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - name: Seed Mintfile (hash A)
@@ -3005,7 +3005,7 @@ jobs:
       RENV_PATHS_ROOT: ${{ github.workspace }}/.renv-cache
     defaults: { run: { shell: bash } }
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: actions/download-artifact@v8
         with: { name: dist-bundle, path: dist }
       - id: get-version
